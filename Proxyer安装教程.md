@@ -50,6 +50,18 @@ sudo chmod +x /usr/local/bin/docker-compose
 
 ```
 # 下载docker-compose.yml到本地
-sudo curl -L "https://get.daocloud.io/docker/compose/releases/download/1.24.1/docker-compose-$(uname -s)-$(uname -m)" -o docker-compose.yml
+curl -sSL https://github.com/everythingproxyer/proxyer/raw/master/docker-compose.yaml -o docker-compose.yml
+```
+
+接下来就可以使用docker-compose.yml来下载镜像并且运行服务了。在运行服务之前proxyer需要你设置一个服务器对外的IP地址，通过环境变量`PROXYER_PUBLIC_IP`来设置。您可以使用下面的方式简单的设置并且启动服务
 
 ```
+PROXYER_PUBLIC_IP={你的公网IP地址} docker-compose up -d
+```
+
+假设您的公网服务器地址是`121.11.111.111`那么您的安装命令是
+
+```
+PROXYER_PUBLIC_IP=121.11.111.111 docker-compose up -d
+```
+
