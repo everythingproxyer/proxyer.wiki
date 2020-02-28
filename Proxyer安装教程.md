@@ -35,6 +35,7 @@ sudo service docker restart
 dnf install https://download.docker.com/linux/centos/7/x86_64/stable/Packages/containerd.io-1.2.6-3.3.el7.x86_64.rpm
 ```
 - 安装Docker的时候，有时间由于网络原因可能会比较慢，卡在最后的步骤没有响应，不需要担心，这是正常现象，只是因为下载Docker比较慢的原因（最长等过十分钟）。
+- 如果上面的方案不行，你可以使用其它的方法来安装Docker，网上各种方法很多。
 
 #### 一键安装docker-compose
 
@@ -48,5 +49,7 @@ sudo chmod +x /usr/local/bin/docker-compose
 ## 安装Proxyer服务
 
 ```
+# 下载docker-compose.yml到本地
+sudo curl -L "https://get.daocloud.io/docker/compose/releases/download/1.24.1/docker-compose-$(uname -s)-$(uname -m)" -o docker-compose.yml
 
 ```
