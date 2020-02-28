@@ -83,11 +83,11 @@ http://121.11.111.111:6789/
 ```
 来设置服务端,打开界面设置，会首先让你设置一个服务端的访问密码
 
-![settings_password](a)
+![settings_password](https://github.com/everythingproxyer/proxyer/blob/master/img/set_password.png)
 
 设置完成之后，您就可以下载客户端并且使用了
 
-![mapping](b)
+![mapping](https://github.com/everythingproxyer/proxyer/blob/master/img/mapping.png)
 
 ## 客户端使用
 
@@ -98,4 +98,4 @@ http://121.11.111.111:6789/
 - 打开网页的第一件事，会提示您输入刚刚设置的服务器授权密码
 
 
-![mapping](b)
+![mapping](https://github.com/everythingproxyer/proxyer/blob/master/img/client.png)
