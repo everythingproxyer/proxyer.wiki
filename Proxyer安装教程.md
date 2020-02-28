@@ -16,9 +16,10 @@ Proxyer首先需要安装服务端，服务端安装完成之后，后面使用�
 
 ### Docker 和 Docker-compose安装
 
-docker可以使用如下的命令一键安装
+如果你的服务器已经安装过Docker和Docker-compose，可以忽略这个步骤
 
-- 
+#### docker可以使用如下的命令一键安装
+
 
 ```
 # 1. 一键安装Docker
@@ -34,3 +35,18 @@ sudo service docker restart
 dnf install https://download.docker.com/linux/centos/7/x86_64/stable/Packages/containerd.io-1.2.6-3.3.el7.x86_64.rpm
 ```
 - 安装Docker的时候，有时间由于网络原因可能会比较慢，卡在最后的步骤没有响应，不需要担心，这是正常现象，只是因为下载Docker比较慢的原因（最长等过十分钟）。
+
+#### 一键安装docker-compose
+
+```
+# 下载docker-compose到/usr/local/bin 目录
+sudo curl -L "https://get.daocloud.io/docker/compose/releases/download/1.24.1/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose
+# 为docker-compose设置执行权限
+sudo chmod +x /usr/local/bin/docker-compose
+```
+
+## 安装Proxyer服务
+
+```
+
+```
