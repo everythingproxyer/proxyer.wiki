@@ -1,3 +1,5 @@
+# Proxyer安装使用教程
+
 Proxyer首先需要安装服务端，服务端安装完成之后，后面使用就简单了。Proxyer的安装当前版本使用Docker来进行部署。整体安装步骤如下
 
 1. 安装并且启动docker
@@ -99,3 +101,5 @@ http://121.11.111.111:6789/
 
 
 ![mapping](https://github.com/everythingproxyer/proxyer/blob/master/img/client.png)
+
+每一台设备都会有一个唯一的设备序列号，每一个映射的端口都会有一查询序列号，您可以使用这个序号在服务器上面查询映射出来的地址。
