@@ -65,3 +65,37 @@ PROXYER_PUBLIC_IP={你的公网IP地址} docker-compose up -d
 PROXYER_PUBLIC_IP=121.11.111.111 docker-compose up -d
 ```
 
+如果一切正常，您将会看到如下的打印
+
+```
+root@pdns-server:~# PROXYER_PUBLIC_IP=121.11.111.111 docker-compose up -d
+Starting root_etcd_1      ... done
+Recreating root_install_1 ... done
+Starting root_pdns_1      ... done
+Recreating root_stp_1     ... done
+```
+
+## 使用并设置服务端
+
+如果安装成功，那么您就可以通过浏览器来访问服务器的6789端口，并且设置服务端。以上面的例子为例，您可以通过
+```
+http://121.11.111.111:6789/
+```
+来设置服务端,打开界面设置，会首先让你设置一个服务端的访问密码
+
+![settings_password](a)
+
+设置完成之后，您就可以下载客户端并且使用了
+
+![mapping](b)
+
+## 客户端使用
+
+客户端使用也极其简单，客户端只有一个可执行程序，不会依赖其它配置和第三方文件。下载了对应的客户端之后，运行，可以通过本机的`http://127.0.0.1:9876`来打开界面。
+
+- Windows界面客户端会打开浏览器，然后最小化到右下脚。未来可以继续操作
+- 控制台界面，会打印可以访问的地址，用浏览器访问这个地址即可
+- 打开网页的第一件事，会提示您输入刚刚设置的服务器授权密码
+
+
+![mapping](b)
