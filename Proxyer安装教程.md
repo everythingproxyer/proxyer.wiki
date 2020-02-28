@@ -3,3 +3,34 @@ Proxyer首先需要安装服务端，服务端安装完成之后，后面使用�
 1. 安装并且启动docker
 2. 安装docker-compose
 3. 使用docker-compose自动安装服务端
+
+## 服务器准备以及最低配置
+
+服务端使用Docker安装，本质上支持所有的操作系统，但是目前只是在Ubuntu或者CentOS两个操作系统上面验证过
+
+- Ubuntu或者CentOS操作系统
+- 服务器最低配置
+  - 1G及以上内存，主要是为了最小安装Docker
+  - 对CPU和硬盘要求不高
+- 服务器端口6789、6544、6543、30000 - 65536 是开放的可以外网访问 
+
+### Docker 和 Docker-compose安装
+
+docker可以使用如下的命令一键安装
+
+- 
+
+```
+# 1. 一键安装Docker
+curl -sSL https://get.daocloud.io/docker | sh
+# 2. 启动Docker服务
+sudo service docker restart
+```
+
+特别注意
+
+- 如果是在CentOS，建议先升级`containerd.io`, 可以使用如下的命令直接安装
+```
+dnf install https://download.docker.com/linux/centos/7/x86_64/stable/Packages/containerd.io-1.2.6-3.3.el7.x86_64.rpm
+```
+- 安装Docker的时候，有时间由于网络原因可能会比较慢，卡在最后的步骤没有响应，不需要担心，这是正常现象，只是因为下载Docker比较慢的原因（最长等过十分钟）。
