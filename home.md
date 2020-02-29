@@ -52,7 +52,7 @@ sudo chmod +x /usr/local/bin/docker-compose
 
 ```
 # 下载docker-compose.yml到本地
-curl -sSL https://github.com/everythingproxyer/proxyer/raw/master/docker-compose.yaml -o docker-compose.yml
+curl -sSL https://gitee.com/guangleihe/proxyer/raw/master/docker-compose.yaml -o docker-compose.yml
 ```
 
 接下来就可以使用docker-compose.yml来下载镜像并且运行服务了。在运行服务之前proxyer需要你设置一个服务器对外的IP地址或者域名，通过环境变量`PROXYER_PUBLIC_IP`来设置。您可以使用下面的方式简单的设置并且启动服务.
@@ -85,11 +85,11 @@ http://121.11.111.111:6789/
 ```
 来设置服务端,打开界面设置，会首先让你设置一个服务端的访问密码
 
-![settings_password](https://github.com/everythingproxyer/proxyer/blob/master/img/set_password.png)
+![settings_password](https://gitee.com/guangleihe/proxyer/raw/master/img/set_password.png)
 
 设置完成之后，您就可以下载客户端并且使用了
 
-![mapping](https://github.com/everythingproxyer/proxyer/blob/master/img/mapping.png)
+![mapping](https://gitee.com/guangleihe/proxyer/raw/master/img/mapping.png)
 
 ## 客户端使用
 
@@ -100,6 +100,6 @@ http://121.11.111.111:6789/
 - 打开网页的第一件事，会提示您输入刚刚设置的服务器授权密码
 
 
-![mapping](https://github.com/everythingproxyer/proxyer/blob/master/img/client.png)
+![mapping](https://gitee.com/guangleihe/proxyer/raw/master/img/client.png)
 
 每一台设备都会有一个唯一的设备序列号，每一个映射的端口都会有一查询序列号，您可以使用这个序号在服务器上面查询映射出来的地址。
